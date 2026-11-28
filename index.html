@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Canva Templates</title>
+<meta name="description" content="Editable Canva templates you can customise in minutes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1d2540; --paper:#f6f7fb; --card:#ffffff; --accent:#0f9d9a; --accent-dark:#0b7c7a; --muted:#5b6482; --line:#dfe3ef;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:"Nunito Sans",Arial,sans-serif;line-height:1.6;font-size:17px}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  header{padding:20px 0}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:1.25rem}
+  nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+  nav a:hover,nav a:focus-visible{color:var(--accent-dark);text-decoration:underline}
+  .hero{padding:56px 0 40px}
+  .hero h1{font-size:clamp(2.2rem,6vw,3.8rem);font-weight:800;max-width:15ch}
+  .hero p{max-width:52ch;color:var(--muted);margin:18px 0 28px}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:600}
+  .btn:hover,.btn:focus-visible{background:var(--accent-dark)}
+  .btn.light{background:transparent;color:var(--accent-dark);border:2px solid var(--accent)}
+  .btn.light:hover,.btn.light:focus-visible{background:var(--accent);color:#fff}
+  section{padding:36px 0}
+  h2{font-size:1.9rem;margin-bottom:20px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:10px}
+  .thumb{height:150px;border-radius:8px;background:linear-gradient(135deg,#d9f1f0,#e7e5fb);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.9rem}
+  .card h3{font-size:1.2rem}
+  .card p{margin:0;color:var(--muted);font-size:.95rem}
+  .price{font-weight:600}
+  .steps{padding-left:20px;max-width:60ch}
+  .steps li{margin-bottom:10px}
+  footer{border-top:1px solid var(--line);margin-top:30px;padding:28px 0;color:var(--muted);font-size:.95rem}
+  a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <!-- EDIT: change the name below -->
+    <div class="brand">My Canva Templates</div>
+    <nav>
+      <a href="#templates">Templates</a>
+      <a href="#how">How it works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <h1>Editable Canva templates, ready in minutes</h1>
+    <p>Pick a template, open it in Canva, change the text and colours, and download your design. No design skills needed.</p>
+    <a class="btn" href="#templates">See templates</a>
+  </div>
+
+  <section id="templates">
+    <div class="wrap">
+      <h2>Templates</h2>
+      <div class="grid">
+
+        <!-- EDIT: copy this whole card block to add more templates -->
+        <article class="card">
+          <div class="thumb">Template preview</div>
+          <h3>Fresher Resume Template</h3>
+          <p>A clean one-page resume layout for first-time job seekers.</p>
+          <span class="price">&#8377;199</span>
+          <!-- EDIT: replace # with your Canva template link -->
+          <a class="btn" href="#">Get this template</a>
+        </article>
+
+        <article class="card">
+          <div class="thumb">Template preview</div>
+          <h3>Instagram Post Pack</h3>
+          <p>10 matching post designs for a small business or personal brand.</p>
+          <span class="price">&#8377;249</span>
+          <a class="btn" href="#">Get this template</a>
+        </article>
+
+        <article class="card">
+          <div class="thumb">Template preview</div>
+          <h3>Weekly Planner</h3>
+          <p>A printable weekly planner you can edit and reuse every week.</p>
+          <span class="price">&#8377;149</span>
+          <a class="btn" href="#">Get this template</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li>Choose a template and complete the purchase.</li>
+        <li>Open the Canva link you receive.</li>
+        <li>Edit the text, colours and photos in Canva.</li>
+        <li>Download your design as PDF, PNG or JPG.</li>
+      </ol>
+      <p>You need a free Canva account. Some templates may use Canva Pro items, which you can use in your own designs.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Questions?</h2>
+      <p>Write to me and I will reply as soon as I can.</p>
+      <!-- EDIT: replace with your own email address -->
+      <a class="btn light" href="mailto:youremail@example.com">Email me</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 My Canva Templates. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
